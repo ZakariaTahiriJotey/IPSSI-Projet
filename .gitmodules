@@ -1,3 +1,6 @@
 [submodule "TP-JS"]
 	path = TP-JS
 	url = https://github.com/ZakariaTahiriJotey/IPSSI-JS.git
+[submodule "BDD"]
+	path = BDD
+	url = https://github.com/Angie-tech888/tp_SQL.git
