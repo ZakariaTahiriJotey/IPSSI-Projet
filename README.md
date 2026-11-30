@@ -10,4 +10,5 @@ Projet Web contenant les TP d'HTML, CSS, JS et PHP.
 
 ## Comment utiliser
 
-Ouvrir "index.html" dans un navigateur.
+Ouvrir [ce lien](https://zakariatahirijotey.github.io/TP-HTML/) pour le projet HTML.
+Ouvrir [ce lien](https://zakariatahirijotey.github.io/IPSSI-JS/) pour le projet JS.
