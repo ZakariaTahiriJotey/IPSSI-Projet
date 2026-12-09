@@ -7,3 +7,6 @@
 [submodule "TP-HTML"]
 	path = TP-HTML
 	url = https://github.com/ZakariaTahiriJotey/TP-HTML.git
+[submodule "TP-BDD"]
+	path = TP-BDD
+	url = https://github.com/ZakariaTahiriJotey/BDD.git
